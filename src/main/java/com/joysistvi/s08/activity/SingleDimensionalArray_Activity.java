@@ -16,7 +16,7 @@ public class SingleDimensionalArray_Activity {
             System.out.print("Enter number #" + (i + 1) + ": ");
             numbers[i] = scanner.nextInt();
         }
-        
+
         int highestNumber = numbers[0];
         int lowestNumber = numbers[0];
 
