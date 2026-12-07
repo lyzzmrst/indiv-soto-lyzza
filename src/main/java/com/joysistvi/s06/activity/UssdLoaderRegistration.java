@@ -1,4 +1,4 @@
-package com.joysistvi.s06.discussion.activity;
+package com.joysistvi.s06.activity;
 import java.util.Scanner;
 
 public class UssdLoaderRegistration {
