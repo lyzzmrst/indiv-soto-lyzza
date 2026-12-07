@@ -9,22 +9,20 @@ public class GradesAverageReport_Activity {
         Scanner scanner = new Scanner(System.in);
 
 
-
         System.out.print("Enter number of students: ");
         int totalSizeOfStudents = scanner.nextInt();
 
         System.out.print("Enter number of subjects: ");
         int totalSizeOfSubjects = scanner.nextInt();
 
-        scanner.nextLine(); // consume buffer
-
+        scanner.nextLine();
+        // consume buffer
 
 
         String[] nameOfSubjects = new String[totalSizeOfSubjects];
         String[] nameOfStudents = new String[totalSizeOfStudents];
         int[][] studentData = new int[totalSizeOfStudents][totalSizeOfSubjects];
         double[] average = new double[totalSizeOfStudents];
-
 
 
         System.out.println("\nEnter subject names:");
@@ -35,7 +33,6 @@ public class GradesAverageReport_Activity {
         }
 
 
-        // DATA LOOP
         for (int rows = 0; rows < nameOfStudents.length; rows++) {
 
             System.out.print("\nName of Student " + (rows + 1) + ": ");
@@ -55,18 +52,11 @@ public class GradesAverageReport_Activity {
 
             scanner.nextLine();
 
-            // TOTAL
             average[rows] = totalGrade * 1.0 / totalSizeOfSubjects;
-        }
 
 
 
-
-        System.out.println("\n========== STUDENTS GRADES ==========");
-
-        for (int rows = 0; rows < nameOfStudents.length; rows++) {
-
-            System.out.println("\nName of Student " + (rows + 1) + ": " + nameOfStudents[rows]);
+            System.out.println("Name of Student: " + nameOfStudents[rows]);
             System.out.println("Grades:");
 
             for (int column = 0; column < nameOfSubjects.length; column++) {
