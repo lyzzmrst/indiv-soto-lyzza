@@ -10,7 +10,7 @@ public class StringMethods_Activity {
         Scanner scanner = new Scanner(System.in);
 
 
-//        toLowerCase() - Converts all characters in a string or a single character to lowercase.
+        // toLowerCase() - Converts all characters in a string or a single character to lowercase.
         String lowerCasing = "JAVA";
         System.out.println(lowerCasing.toLowerCase());
         // OUTPUT ---> toUpperCase(): java

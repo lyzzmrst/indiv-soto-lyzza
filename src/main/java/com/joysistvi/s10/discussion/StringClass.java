@@ -1,43 +1,65 @@
 package com.joysistvi.s10.discussion;
+
 import java.util.Scanner;
+
 public class StringClass {
+
+    // RBAC -> Role Based Access Control
+    // Program that identifies the access level of a role typed by the user
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        String registeredPin = "1234";
-        int maxAttempts = 3;
-        boolean accessGranted = false;
+        String access;
+        while(true) {
+            System.out.print("Enter role (ADMIN/TRAINER/TRAINEE): ");
+            String role = scanner.nextLine().trim();
 
-        System.out.println("   B P I    P I N   ");
+            // toUpperCase() converts the input to ALL CAPS first
 
-        for (int attempt = 1; attempt <= maxAttempts; attempt++) {
-
-            System.out.println("Enter PIN: ");
-            String pin = scanner.nextLine();
-
-            if (pin.equals(registeredPin)) {
-                System.out.println("Access Granted!");
-                accessGranted = true;
+            if (role.equalsIgnoreCase("ADMIN")) {
+                access = "Full access: manage users and activity";
+                break;
+            } else if (role.equalsIgnoreCase("TRAINER")) {
+                access = "Can record activities";
+                break;
+            } else if (role.equalsIgnoreCase("TRAINEE")){
+                access = "Can view own submitted activity and check result";
                 break;
             } else {
-                int remaining = maxAttempts - attempt;
-
-                System.out.println("Incorrect PIN.");
-
-                if (remaining > 0) {
-                    System.out.println("Attempts Remaining: " + remaining);
-                }
+                System.out.println("Invalid Input. Please enter a valid role\n") ;
             }
         }
 
-        if (!accessGranted) {
-            System.out.println("Your account is temporarily locked. Please contact support.");
-        }
+        System.out.println(access);
 
-        }
 
-//        String word = "Java";
+//        String access = switch (role.toUpperCase()) {
+//            case "ADMIN" -> "Full access: manage users and activity";
+//            case "TRAINER" -> "Can record activities";
+//            case "TRAINEE" -> "Can view own submitted activity and check result";
+//            default -> "No access";
 //
-//        System.out.println(word.charAt(3));
-    }
+//        };
+//
+//        System.out.println(access);
+        scanner.close();
 
+
+    }
+}
+
+
+/*
+String middleName = "Winter";
+
+       char middleInitial = middleName.charAt(0);
+
+        //System.out.println(middleInitial);
+
+        // method chaining
+        //System.out.println("Enter Y to proceed");
+
+        System.out.println(middleName.length());
+        System.out.println(middleName.toUpperCase());
+        System.out.println(middleName.toLowerCase());
+ */
