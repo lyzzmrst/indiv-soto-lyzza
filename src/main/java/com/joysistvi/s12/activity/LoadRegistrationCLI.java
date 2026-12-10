@@ -43,7 +43,8 @@ public class LoadRegistrationCLI {
             case 3 -> powerAll();
             case 4 -> allNet();
             case 5 -> unli5GPromos();
-            case 0 -> running = false;
+            case 0 -> {System.out.println("Session Ended");
+                running = false;}
             default -> {
                 return;
             }
@@ -70,8 +71,7 @@ public class LoadRegistrationCLI {
             case 2 -> promoDetailsMenu(promoDesc2, promoType2);
             case 3 -> promoDetailsMenu(promoDesc3, promoType3);
             case 4 -> promptMainMenu();
-            case 5 -> {
-                System.out.println("Session ended.");
+            case 0 -> {System.out.println("Session Ended");
                 running = false;}
             default -> {return;}
         }
@@ -97,8 +97,7 @@ public class LoadRegistrationCLI {
             case 2 -> promoDetailsMenu(promoDesc2, promoType2);
             case 3 -> promoDetailsMenu(promoDesc3, promoType3);
             case 4 -> promptMainMenu();
-            case 5 -> {
-                System.out.println("Session ended.");
+            case 0 -> {System.out.println("Session Ended");
                 running = false;}
             default -> {return;}
         }
@@ -124,8 +123,7 @@ public class LoadRegistrationCLI {
             case 2 -> promoDetailsMenu(promoDesc2, promoType2);
             case 3 -> promoDetailsMenu(promoDesc3, promoType3);
             case 4 -> promptMainMenu();
-            case 5 -> {
-                System.out.println("Session ended.");
+            case 0 -> {System.out.println("Session Ended");
                 running = false;}
             default -> {return;}
         }
@@ -151,8 +149,7 @@ public class LoadRegistrationCLI {
             case 2 -> promoDetailsMenu(promoDesc2, promoType2);
             case 3 -> promoDetailsMenu(promoDesc3, promoType3);
             case 4 -> promptMainMenu();
-            case 5 -> {
-                System.out.println("Session ended.");
+            case 0 -> {System.out.println("Session Ended");
                 running = false;}
             default -> {return;}
         }
@@ -178,8 +175,7 @@ public class LoadRegistrationCLI {
             case 2 -> promoDetailsMenu(promoDesc2, promoType2);
             case 3 -> promoDetailsMenu(promoDesc3, promoType3);
             case 4 -> promptMainMenu();
-            case 5 -> {
-                System.out.println("Session ended.");
+            case 0 -> {System.out.println("Session Ended");
                 running = false;}
             default -> {return;}
         }
@@ -215,9 +211,12 @@ public class LoadRegistrationCLI {
                 System.out.println("Invalid input. Please enter a number.");
             }
         }
+
         scanner.close();
-        return 0;
+        return 10;
     }
+
+
 
     public static void clearScreen() {
         System.out.print("\033[H\033[2J");
