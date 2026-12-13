@@ -10,11 +10,9 @@ public class Main {
         System.out.println("=== Ballpen ===");
         System.out.println(ballpen);
         ballpen.write();
-
         System.out.println("\n=== Marker ===");
         System.out.println(marker);
         marker.write();
-
         System.out.println("\n=== Pencil ===");
         System.out.println(pencil);
         pencil.write();
