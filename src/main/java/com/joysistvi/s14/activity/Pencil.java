@@ -15,7 +15,8 @@ public class Pencil extends Pen{
 
     @Override
     public String toString() {
-        return "Type: Pencil\n" +
+        return "\n=== Pencil ===\n" +
+                "Type: Pencil\n" +
                 super.toString() + '\n' +
                 "Hardness: " + hardness;
     }

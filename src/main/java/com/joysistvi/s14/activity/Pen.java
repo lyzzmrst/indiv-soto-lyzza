@@ -19,7 +19,7 @@ public class Pen {
     public String toString() {
         return "Brand: " + brand +  "\n" +
                 "Color: " + color +  "\n" +
-                "WeightInGrams: " + weightInGrams;
+                "Weight in Grams: " + weightInGrams;
     }
 
     public String getBrand() {

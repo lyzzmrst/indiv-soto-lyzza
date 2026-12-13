@@ -15,9 +15,11 @@ public class Ballpen extends Pen {
 
     @Override
     public String toString() {
-        return "Type: Ballpen\n" +
+        return "=== Ballpen ===\n" +
+                "Type: Ballpen\n" +
                 super.toString() + "\n" +
                 "PointSize: " + pointSize;
+
     }
 
     public double getPointSize() {

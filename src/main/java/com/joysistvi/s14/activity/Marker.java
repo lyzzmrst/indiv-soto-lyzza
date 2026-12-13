@@ -15,7 +15,8 @@ public class Marker extends Pen{
 
     @Override
     public String toString() {
-        return "Type: Marker\n" +
+        return "\n=== Marker ===\n" +
+                "Type: Marker\n" +
                 super.toString() + "\n" +
                 "Permanent: " + (permanent ? "Yes" : "No") ;
     }
