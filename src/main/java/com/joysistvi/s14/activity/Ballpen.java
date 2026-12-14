@@ -18,7 +18,7 @@ public class Ballpen extends Pen {
         return "=== Ballpen ===\n" +
                 "Type: Ballpen\n" +
                 super.toString() + "\n" +
-                "PointSize: " + pointSize;
+                "Point Size: " + pointSize;
 
     }
 
