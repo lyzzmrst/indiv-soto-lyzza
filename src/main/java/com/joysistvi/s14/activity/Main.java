@@ -7,13 +7,13 @@ public class Main {
         Marker marker = new Marker("Pentel","Red",35.0,true);
         Pencil pencil = new Pencil("Mongol", "Yellow",10.0,"2B");
 
-
+        System.out.println("=== Ballpen ===");
         System.out.println(ballpen);
         ballpen.write();
-
+        System.out.println("\n=== Marker ===");
         System.out.println(marker);
         marker.write();
-
+        System.out.println("\n=== Pencil ===");
         System.out.println(pencil);
         pencil.write();
     }
