@@ -27,7 +27,7 @@ public class Ballpen extends Pen {
     public String toString() {
         return "Type: Ballpen\n" +
                 super.toString() + "\n" +
-                "PointSize: " + pointSize;
+                "Point Size: " + pointSize;
     }
 
     public double getPointSize() {
