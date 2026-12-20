@@ -19,18 +19,18 @@ public class Main {
         viewArchivedSongs();
 
         // Try these one at a time with IDs and values that exist in your database.
-        // searchAlbums("Ben");
-        // searchSongs("Harana");
-        // createAlbum("Sample Album", 2026, 1);
-        // updateAlbum(1, "Updated Album", 2026, 1);
-        // deleteAlbum(1);
-        // archiveAlbum(1);
-        // restoreAlbum(1);
-        // createSong("Sample Song", "Pop", "3:45", 1);
-        // updateSong(1, "Updated Song", "Pop", "3:50", 1);
-        // deleteSong(1);
-        // archiveSong(1);
-        // restoreSong(1);
+//         searchAlbums("Ben");
+//         searchSongs("Harana");
+//         createAlbum("Sample Album", 2026, 1);
+//         updateAlbum(1, "Updated Album", 2026, 1);
+//         deleteAlbum(1);
+//         archiveAlbum(1);
+//         restoreAlbum(1);
+//         createSong("Sample Song", "Pop", "3:45", 1);
+//         updateSong(1, "Updated Song", "Pop", "3:50", 1);
+//         deleteSong(1);
+//         archiveSong(1);
+//         restoreSong(1);
     }
 
     private static Connection connect() throws SQLException {
